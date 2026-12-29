@@ -10,7 +10,6 @@
   "funding": "https://tidelift.com/funding/github/npm/sockjs-client",
   "browser": {
     "./lib/transport/driver/websocket.js": "./lib/transport/browser/websocket.js",
-    "eventsource": "./lib/transport/browser/eventsource.js",
     "./lib/transport/driver/xhr.js": "./lib/transport/browser/abstract-xhr.js",
     "crypto": "./lib/utils/browser-crypto.js",
     "events": "./lib/event/emitter.js"
@@ -30,7 +29,6 @@
   ],
   "dependencies": {
     "debug": "^3.2.7",
-    "eventsource": "^2.0.2",
     "faye-websocket": "^0.11.4",
     "inherits": "^2.0.4",
     "url-parse": "^1.5.10"
